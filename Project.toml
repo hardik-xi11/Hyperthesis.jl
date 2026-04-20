@@ -1,0 +1,13 @@
+name = "Hyperthesis"
+uuid = "f7b1a3a9-ce47-4d66-8666-b3750cee11a2"
+authors = ["hardik-xi11 <hardikkumarpro0005@gmail.com> and contributors"]
+version = "1.0.0-DEV"
+
+[compat]
+julia = "1.12"
+
+[extras]
+Test = "8dfed614-e22c-5e08-85e1-65c5234f0b40"
+
+[targets]
+test = ["Test"]
