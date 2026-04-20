@@ -1,3 +1,6 @@
 [deps]
 Documenter = "e30172f5-a6a5-5a46-863b-614d45cd2de4"
 Hyperthesis = "f7b1a3a9-ce47-4d66-8666-b3750cee11a2"
+
+[compat]
+Documenter = "1.17.0"
